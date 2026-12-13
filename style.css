@@ -1,0 +1,7 @@
+.postprofile {
+  position: -webkit-sticky; /* For Safari support */
+  position: sticky;
+  top: 70px; /* Distance from the top of the viewport where it sticks */
+  /* align-self: flex-start; /* Important if .inner uses display: flex */ /*
+  background-color: (83, 100, 130); */
+}
