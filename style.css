@@ -1,5 +1,8 @@
 .postprofile {
-  position: -webkit-sticky; /* For Safari support */
-  position: sticky;
+position: -webkit-sticky;
+position: -moz-sticky;
+position: -ms-sticky;
+position: -o-sticky;
+position: sticky;
   top: 70px; /* Distance from the top of the viewport where it sticks */
 }
