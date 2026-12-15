@@ -1,0 +1,96 @@
+#page-header {
+  overflow: visible !important;
+  position: sticky;
+  top: -122px; /* Replace 60px with the exact height of the first header */
+  z-index: 1000;
+}
+
+@media (max-width: 980px) {
+  #page-header {
+    top: -190px;
+  }
+}
+
+@media (max-width: 845px) {
+  #page-header {
+    top: -190px;
+  }
+}
+@media (max-width: 770px) {
+  #page-header {
+    top: -53px;
+  }
+}
+
+.imcger-quote-button {
+  z-index: 0;
+}
+
+/*
+.postprofile {
+position: -webkit-sticky; /* For Safari support */ /*
+position: sticky;
+top: 70px; /* Distance from the top of the viewport where it sticks */
+/* align-self: flex-start; /* Important if .inner uses display: flex */ /*
+  background-color: (83, 100, 130);
+} */
+
+.post.bg1 .inner .postprofile {
+  position: -webkit-sticky; /* For Safari support */
+  position: sticky !important;
+  top: 70px !important; /* Distance from the top of the viewport where it sticks */
+  /* background-color: rgb(236, 243, 247) !important; */
+z-index: 1 !important; /* required to ensure it appears above quotes inside posts */
+}
+
+.post.bg2 .inner .postprofile {
+  position: -webkit-sticky; /* For Safari support */
+  position: sticky;
+  top: 70px; /* Distance from the top of the viewport where it sticks */
+   /* background-color: rgb(225, 235, 242) !important; */
+z-index: 1 !important; /* required to ensure it appears above quotes inside posts */
+}
+
+.inner {
+  overflow: visible !important;
+}
+
+#abbc3_buttons {
+  position: sticky !important;
+  top: 70px;
+  z-index: 20000 !important;
+}
+
+textarea {
+  overflow: visible !important;
+}
+
+/*
+
+@media (max-width: 700px) {
+  .post.bg1 .inner .postprofile {
+    z-index: 1;
+    top: 65px;
+    background-color: rgb(236, 243, 247) !important;
+    border-bottom: none;
+    width: 200px;
+  }
+  .post.bg2 .inner .postprofile {
+    z-index: 1;
+    top: 65px;
+    background-color: rgb(225, 235, 242) !important;
+    border-bottom: none;
+    width: 200px;
+  }
+  .post-buttons {
+    position: sticky;
+    top: 70px;
+    /* z-index: 2; */
+    /*
+    .postprofile,
+    .post-buttons {
+      display: flex !important;
+    }
+  }
+}
+

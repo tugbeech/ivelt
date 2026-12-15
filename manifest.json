@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "Ivelt Extension",
+    "version": "1.0.0",
+    "description": "A browser extension for Ivelt.",
+
+"content_scripts": [
+{
+"matches": ["*://*.ivelt.com/*"],
+"css": ["ivelt-sticky-header.css", "ivelt-sticky-profile.css"],
+"js": ["ivelt-next-unread.js"],
+"run_at": "document_idle"
+}
+]
+}
